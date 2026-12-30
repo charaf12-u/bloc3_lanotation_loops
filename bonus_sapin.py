@@ -1,6 +1,14 @@
-try :
 
-    a = 0
+try:
+    print("******************** Bonjour *************************")
+    a = int(input("Enter le nombre de etoiles : "))
 
-except Exception as e :
-    print ("Error : " , e)
+    s = ""
+
+    for i in range(1, a + 1):
+        s += " " * (a - i) + "*" * (2 * i - 1) + "\n"
+
+    print(s)
+
+except Exception as e:
+    print("Error :", e)

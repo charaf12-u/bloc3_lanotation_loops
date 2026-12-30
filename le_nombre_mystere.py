@@ -13,6 +13,7 @@ try :
             n = int (input("entrer autre number  : "))
             a += 1
 
+    print( "*****************************************************")
     print ( f"Bravo, trouvé en {a} essais")
             
 
